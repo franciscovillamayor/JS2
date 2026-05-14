@@ -1,0 +1,9 @@
+{
+  "puerto": 3001,
+  "nombreApp": "Proyecto 1 - Generación",
+  "carpetaSubidas": "uploads",
+  "limites": {
+    "minimoNumeros": 10,
+    "maximoNumeros": 20
+  }
+}

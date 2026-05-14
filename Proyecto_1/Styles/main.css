@@ -1,0 +1,162 @@
+/* definición de variables para temas claro y oscuro - PROYECTO 1 (VIOLETA) */
+:root {
+    --primary: #8b5cf6;
+    --primary-hover: #7c3aed;
+    --bg-light: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #1e293b !important;
+    --text-muted: #475569 !important;
+    --border-color: #e2e8f0;
+    --gradient-1: linear-gradient(135deg, #8b5cf6 0%, #d946ef 100%);
+    --shadow: 0 4px 15px rgba(139, 92, 246, 0.1);
+}
+
+[data-bs-theme="dark"] {
+    --bg-light: #0f172a;
+    --card-bg: #1e293b;
+    --text-main: #f8fafc !important;
+    --text-muted: #cbd5e1 !important;
+    --border-color: #334151;
+    --shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-main);
+    transition: background-color 0.4s ease, color 0.4s ease;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.custom-navbar {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    width: 100%;
+    padding: 1rem 2rem !important;
+}
+
+.container-fluid {
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.container {
+    max-width: 100% !important;
+    padding: 0 5% !important;
+}
+
+.gradient-text {
+    background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+.hero-section {
+    background: radial-gradient(circle at top right, rgba(139, 92, 246, 0.08), transparent);
+    width: 100%;
+    margin: 0;
+    padding: 40px 0 !important;
+}
+
+.custom-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color) !important;
+    border-radius: 2rem !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    padding: 1rem !important;
+}
+
+.custom-card:hover {
+    box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2) !important;
+}
+
+.icon-box {
+    width: 40px;
+    height: 40px;
+    background: var(--gradient-1);
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.btn-theme-toggle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn-gradient {
+    background: var(--gradient-1);
+    border: none;
+    color: white;
+}
+
+.custom-input {
+    border-radius: 14px 0 0 14px !important;
+    border: 1px solid var(--border-color);
+    padding: 16px 24px !important;
+    background-color: var(--card-bg) !important;
+}
+
+.btn-primary {
+    border-radius: 0 14px 14px 0 !important;
+    padding: 0 30px !important;
+    background: var(--gradient-1) !important;
+    border: none !important;
+}
+
+.num-chip {
+    padding: 8px 16px;
+    background: var(--bg-light);
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: fadeInScale 0.3s ease-out;
+}
+
+.btn-close-sm {
+    font-size: 0.7rem;
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+/* animaciones de carga - eliminadas para evitar parpadeo al cambiar tema */
+.animate-up, .animate-up-delay {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+header {
+    margin-top: 60px !important; /* Separar el título del encabezado/navbar */
+    margin-bottom: 50px !important;
+}
+
+/* Transiciones suaves para evitar saltos bruscos */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.min-h-50 {
+    min-height: 50px;
+}

@@ -1,0 +1,7 @@
+REPORTE DE PROCESAMIENTO - PROYECTO 2
+
+Números analizados: 19
+Números útiles (igual inicio/fin): 6
+Números no útiles: 13
+Porcentaje de utilidad: 31.58%
+Factoriales encontrados: 

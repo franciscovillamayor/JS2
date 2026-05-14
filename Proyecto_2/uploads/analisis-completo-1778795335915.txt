@@ -1,0 +1,9 @@
+REPORTE DE PROCESAMIENTO DETALLADO - PROYECTO 2
+
+Total de números: 10
+Números útiles (igual inicio/fin, >1 cifra): 3
+Números no útiles: 7
+Porcentaje de utilidad: 30.00%
+Factoriales encontrados: 1, 2, 120, 6
+
+Todos los números (ordenados): 1, 2, 3, 6, 33, 44, 120, 123, 250, 555
